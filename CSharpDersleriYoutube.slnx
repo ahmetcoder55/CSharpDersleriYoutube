@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Arrays/Arrays.csproj" Id="3d7e87f3-af86-4d9e-9c31-638e340e5a45" />
   <Project Path="Donguler/Donguler.csproj" />
   <Project Path="HelloWorld/HelloWorld.csproj" />
   <Project Path="KosulYapilari/KosulYapilari.csproj" Id="05a8abc3-213f-4942-86de-90a78ebd0d57" />
